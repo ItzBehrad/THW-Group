@@ -38,7 +38,7 @@ Every project is an opportunity to learn something new and take another step for
 
 📖 Our Story
 
-THW Group began its journey in early 2022, founded by Behrad, also known as 724phs.
+THW Group began its journey in early 2021, founded by Behrad, also known as 724phs.
 
 In its early days, the group was at the beginning of its creative journey. As time went on, its direction developed toward game creation and the exploration of interactive experiences.
 
@@ -52,7 +52,7 @@ Name: Behrad
 Developer Username: 724phs
 Role: Founder & Game Developer
 Country: Iran 🇮🇷
-Founded: Early 2022
+Founded: Early 2021
 
 THW Group was founded by Behrad with the goal of exploring game development and turning creative ideas into playable experiences.
 
