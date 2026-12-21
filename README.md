@@ -8,7 +8,7 @@ Create. Innovate. Inspire.
 
 🎮 About THW Group
 
-THW Group is an independent Iranian game development group founded by Behrad (724phs) in early 2022.
+THW Group is an independent Iranian game development group founded by Behrad (724phs) in early 2021.
 
 What started as a creative passion gradually evolved into a journey in game development, with a focus on creating interactive experiences, exploring new ideas, and bringing virtual worlds to life.
 
